@@ -1,5 +1,5 @@
 # Error-handling-shell-scripting-
-Dr. Muogbo, here is a meticulous, paraphrased project report that covers exactly the remaining scope shown in your images on “Error Handling in Shell Scripting,” with careful explanations of each action and why it matters, and stopping exactly where the lesson stops.
+
 
 Title: Mini Project — Error Handling in Shell Scripting
 
